@@ -64,7 +64,7 @@ I build practical systems with a focus on sound engineering, thoughtful architec
 
 ## 🧩 Featured Projects
 
-### 🌾 [KrishiMitr-AI](https://github.com/adi785/krishimitr-ai)
+### 🌾 [KrishiMitr-AI](https://github.com/adi785/cattle-cognition-india)
 > AI-powered agricultural decision support system
 
 - **Tech:** `Python` • `Machine Learning` • `FastAPI` • `Data Analysis`
