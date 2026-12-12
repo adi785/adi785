@@ -121,7 +121,7 @@ I’m open to **software engineering opportunities, startup projects, open-sourc
   <a href="https://sites.google.com/view/aditya-falor/home" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:falor2govind@gmail.com">
+  <a href="mailto:aditya@innovyom.tech">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://instagram.com/aditya_falor" target="_blank">
