@@ -95,7 +95,7 @@ I build practical systems with a focus on sound engineering, thoughtful architec
 
 <div align="center">
 
-<a href="https://github.com/adi785"><img src="https://github-readme-stats.vercel.app/api?username=adi785&show_icons=true&hide=stars&count_private=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Aditya’s GitHub stats" /></a>
+<a href="https://github.com/adi785"><img src="https://github-readme-stats.vercel.app/api?username=adi785&show_icons=true&hide=stars&count_private=true&theme=tokyonight&hide_border=true" alt="Aditya’s GitHub stats" /></a>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adi785&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most-used languages" />
 
 </div>
