@@ -64,11 +64,11 @@ I build practical systems with a focus on sound engineering, thoughtful architec
 
 ## 🧩 Featured Projects
 
-### 🌾 [KrishiMitr-AI](https://github.com/adi785/cattle-cognition-india)
-> AI-powered agricultural decision support system
+### 🌾 [CattleCognition-AI](https://github.com/adi785/cattle-cognition-india)
+> AI-powered recognition of Cattle & Buffaloes
 
 - **Tech:** `Python` • `Machine Learning` • `FastAPI` • `Data Analysis`
-- Provides data-driven insights for precision agriculture and crop optimization.
+- Provides data-driven identification for precise cattle & bullock.
 - Designed with accessibility, field usability, and scalable inference in mind.
 
 ---
